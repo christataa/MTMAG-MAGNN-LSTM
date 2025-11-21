@@ -1,0 +1,19 @@
+{
+  "seq_len": 5,
+  "batch_size": 32,
+  "epochs": 50,
+  "learning_rate": 0.001,
+  "weight_decay": 1e-05,
+  "patience": 10,
+  "g_hidden_dim": 64,
+  "g_heads": 4,
+  "g_layers": 2,
+  "lstm_hidden": 64,
+  "lstm_layers": 2,
+  "use_attention": true,
+  "dropout": 0.1,
+  "use_multi_mask": true,
+  "num_views": 2,
+  "alpha": 0.5,
+  "max_rows": 50000
+}

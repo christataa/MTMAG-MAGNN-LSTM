@@ -1,0 +1,21 @@
+MAGNN-LSTM/
+├─ src/                          # Source code modules
+│  ├─ data_pipeline.py           # Data preprocessing pipeline
+│  ├─ graph_utils.py             # Graph construction utilities
+│  ├─ model.py                   # Neural network architectures
+│  └─ train_eval.py              # Training/evaluation orchestration
+├─ data/
+│  └─ raw/                       # Raw datasets (gitignored)
+│     ├─ train.csv               # Training data
+│     ├─ val.csv                 # Validation data (optional)
+│     ├─ test.csv                # Test data (optional)
+│     ├─ holdout.csv             # Holdout evaluation set (optional)
+│     └─ social_edges.csv        # Station connectivity graph (optional)
+├─ outputs/                      # Model artifacts (gitignored)
+│  ├─ hybrid_magnn_lstm.pt       # Trained model checkpoint
+│  ├─ summary.json               # Training summary
+│  ├─ test_metrics.json          # Test set performance
+│  └─ holdout_metrics.json       # Holdout set performance
+├─ requirements.txt              # Python dependencies
+├─ .gitignore                    # Git exclusions
+└─ README.md                     # This file
